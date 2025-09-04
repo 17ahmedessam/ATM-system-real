@@ -1,0 +1,12 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+<h2>Deposit</h2>
+<form method="post">
+    <label>Amount:</label>
+    <input type="number" step="0.01" name="amount" />
+    <button type="submit">Deposit</button>
+</form>
+<p>@ViewBag.Message</p>
+<a href="/Account/Dashboard">Back</a>
+
